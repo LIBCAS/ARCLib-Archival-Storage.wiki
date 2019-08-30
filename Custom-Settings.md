@@ -5,6 +5,7 @@ Configuration of the Archival Storage is done through the *src/main/resources/ap
 **security.jwt.secret** base64 encoded key used to sign the token  
 **security.jwt.expiration** validity of the JWT token in seconds  
 **spring.datasource** database configuration  
+**spring.servlet.multipart.location** directory used by spring as temporary storage for uploaded files  
 **spring.mail** mail server configuration  
 **mail** mail content configuration  
 **env** use *staging* to refresh the database with initial test data
