@@ -10,7 +10,7 @@ Configuration of the Archival Storage is done through the *src/main/resources/ap
 **mail** mail content configuration  
 **env** use *staging* to refresh the database with initial test data
 
-**arcstorage.tmp-folder** workspace folder path  
+**arcstorage.tmpFolder** workspace folder path  
 **arcstorage.auth-key** path to .ppk file with private key used for authorization against remote logical storage  
 **arcstorage.thread-count** number of threads used for asynchronous store request, i.e. those sent by the Ingest  
 **arcstorage.reserved-thread-count** number of threads used for synchronous store request, used e.g. when updating ARCLib XML through the GUI editor  
