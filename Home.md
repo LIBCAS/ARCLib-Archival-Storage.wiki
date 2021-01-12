@@ -1,1 +1,1 @@
-Welcome to the ARCLib-Archival-Storage wiki!
+Welcome to the ARCLib-Archival-Storage wiki! For now, the documentation on this wiki is obsolete, please see http://frnk.lightcomp.cz/download/cuni-ais/doc/arcstorage/arcstorage.html for up to date documentation.
